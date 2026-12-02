@@ -17,7 +17,7 @@ main:
     pdf: https://link.springer.com/article/10.1007/s11263-026-03104-7
     # code:
     # bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/TPDMSE.jpg
+    image: ./assets/img/FFS-DfF.png
     # notes: Early Accept
 
   - title: Robust Signal Enhancement via Fractional Detail Views and Knowledge Guided Multi-view Fusion
