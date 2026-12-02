@@ -1,5 +1,15 @@
 main:
 
+  - title: Speech Enhancement via Diffusion Models with Triple-Path Representation and Residual-Based Adaptive Fusion
+      authors: Jiaqian Zhang, Yuhua Qian, Xinyan Liang, <strong>Zikun Jin</strong> and Shen Hu
+      conference_short: TASLP
+      conference: IEEE Transactions on Audio, Speech and Language Proceesing, 2026.
+      # pdf: https://openreview.net/pdf?id=iIWMjdBZ20
+      # code:
+      # bibtex: https://bib.yliu.me/MICCAI23.txt
+      image: ./assets/img/TPDMSE.jpg
+      # notes: Early Accept
+
   - title: Robust Signal Enhancement via Fractional Detail Views and Knowledge Guided Multi-view Fusion
     authors: <strong>Zikun Jin</strong>, Yuhua Qian*, Xinyan Liang, Jiaqian Zhang, Haijun Geng
     conference_short: ICML
