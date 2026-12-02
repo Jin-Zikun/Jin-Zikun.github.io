@@ -10,6 +10,16 @@ main:
     image: ./assets/img/TPDMSE.jpg
     # notes: Early Accept
 
+  - title: Flexible Focus Sampling for Depth from Focus
+    authors: Jiangfeng Zhang, Yuhua Qian, Tao Yan, Hongren Yan, <strong>Zikun Jin</strong>
+    conference_short: IJCV
+    conference: International Journal of Computer Vision, 2026.
+    pdf: https://link.springer.com/article/10.1007/s11263-026-03104-7
+    # code:
+    # bibtex: https://bib.yliu.me/MICCAI23.txt
+    image: ./assets/img/TPDMSE.jpg
+    # notes: Early Accept
+
   - title: Robust Signal Enhancement via Fractional Detail Views and Knowledge Guided Multi-view Fusion
     authors: <strong>Zikun Jin</strong>, Yuhua Qian*, Xinyan Liang, Jiaqian Zhang, Haijun Geng
     conference_short: ICML
